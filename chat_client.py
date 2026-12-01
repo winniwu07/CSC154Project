@@ -11,7 +11,6 @@ from crypto_utils import (
     load_public_key, public_key_pem, verify_then_decrypt,
 )
 
-
 class ChatClient:
     def __init__(self, name, host, port, data_dir):
         self.name = name
